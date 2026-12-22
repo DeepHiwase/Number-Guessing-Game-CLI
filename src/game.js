@@ -20,3 +20,25 @@ export function evaluateGuess(guess, secret) {
   if (guess === secret) return "correct";
   return secret > guess ? "higher" : "lower";
 }
+
+export function getHint(secret, low, high) {
+  const parity = secret % 2 === 0 ? "even" : "odd";
+  if (high - low > 10) {
+    const mid = Math.floor((low + high) / 2);
+    const half =
+      secret <= mid
+        ? `between ${low} and ${mid}`
+        : `between ${mid + 1} and ${high}`;
+    return `Hint: The number is ${parity} and ${half}.`;
+  }
+  return `Hint: The number is ${parity} and between ${low} and ${high}.`;
+}
+
+export function updateHighScore(highScores, difficultyName, attempts) {
+  const current = highScores[difficultyName];
+  if (current === undefined || attempts < current) {
+    highScores[difficultyName] = attempts;
+    return true;
+  }
+  return false;
+}
