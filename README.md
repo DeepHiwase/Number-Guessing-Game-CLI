@@ -2,6 +2,8 @@
 
 A command-line number guessing game where the computer randomly selects a number between 1 and 100 and you have a limited number of chances to guess it.
 
+Project URL: https://roadmap.sh/projects/number-guessing-game
+
 ## Features
 
 - Three difficulty levels: **Easy** (10 chances), **Medium** (5 chances), and **Hard** (3 chances)
