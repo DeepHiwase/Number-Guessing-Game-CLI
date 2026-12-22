@@ -1,0 +1,17 @@
+{
+  "name": "number-guessing-game",
+  "version": "1.0.0",
+  "description": "A CLI number guessing game with difficulty levels, hints, timer, and high scores.",
+  "type": "module",
+  "bin": {
+    "number-guessing-game": "./bin/game.js"
+  },
+  "scripts": {
+    "start": "node bin/game.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
